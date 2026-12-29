@@ -14,6 +14,15 @@ export default function BusinessVisaPage() {
         "Davet mektubu, seyahat programı ve finansal yapı",
         "İş seyahati amaçlarının güçlü anlatımı",
       ]}
+      note={
+        <>
+          Görüşmelerinizin konusu ürün ihracatıysa, LondraDepo&apos;nun{" "}
+          <a href="https://www.londradepo.com/turkiyeden-ingiltereye-satis" className="underline">
+            Türkiye&apos;den İngiltere&apos;ye satış rehberi
+          </a>{" "}
+          satış modelini, gümrüğü ve depolamayı adım adım anlatır.
+        </>
+      }
     />
   );
 }

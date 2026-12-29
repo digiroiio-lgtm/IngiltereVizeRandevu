@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { ContactForm } from "@/components/contact-form";
@@ -8,9 +9,11 @@ type ServicePageProps = {
   description: string;
   points: string[];
   slug: string;
+  /** Hizmete özel ek bilgi; metin içi bağlantı içerebilir. */
+  note?: ReactNode;
 };
 
-export function ServicePage({ title, description, points, slug }: ServicePageProps) {
+export function ServicePage({ title, description, points, slug, note }: ServicePageProps) {
   return (
     <div className="space-y-8">
       <Breadcrumbs items={[{ href: "/", label: "Ana Sayfa" }, { href: slug, label: title }]} />
@@ -24,6 +27,7 @@ export function ServicePage({ title, description, points, slug }: ServicePagePro
               </li>
             ))}
           </ul>
+          {note && <p className="text-slate-700">{note}</p>}
           <p className="text-sm text-slate-600">
             Danışmanlık ücretleri Birleşik Krallık Hükümeti ücretlerinden ayrıdır. Vize kararları yalnızca UKVI tarafından verilir.
           </p>
